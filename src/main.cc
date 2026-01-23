@@ -965,8 +965,8 @@ int main() {
     /* ============================================================
      * 启动 HTTP 服务
      * ============================================================ */
-    std::cout << "HTTP server listening on 0.0.0.0:8080\n";
-    svr.listen("0.0.0.0", 8080);
+    std::cout << "HTTP server listening on 0.0.0.0:8082\n";
+    svr.listen("0.0.0.0", 8082);
 
     SecureUSB::close();
     return 0;

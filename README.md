@@ -96,7 +96,7 @@ sudo dnf install -y \
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/padd_web.git
+git clone https://github.com/xiii-123/padd_web.git
 cd padd_web
 ```
 
